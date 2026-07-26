@@ -1,0 +1,8 @@
+Task4_Dataset_Analysis/dataset/
+*.tgz
+*.zip
+*.pth
+*.pt
+*.ckpt
+__pycache__/
+outputs/
